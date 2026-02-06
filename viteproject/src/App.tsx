@@ -1,11 +1,11 @@
 import './App.css'
-import Sidebar from './features/sidebar/Sidebar'
+import MainPage from './features/page/MainPage'
 
 function App() {
 
   return (
     <>
-    <Sidebar></Sidebar>
+    <MainPage></MainPage>
     </>
   )
 }
